@@ -9,7 +9,7 @@ authors:
   - family-names: Ray
     given-names: Prasanta Kumar
     affiliation: "Sambalpur University, Odisha, India"
-version: "1.4"
+version: "v1.4"
 date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/Arta1729/pisot-reciprocal-sums-code"
